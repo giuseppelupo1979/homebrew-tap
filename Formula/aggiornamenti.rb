@@ -1,8 +1,8 @@
 class Aggiornamenti < Formula
   desc "Local web page that finds outdated Mac apps and updates them silently"
   homepage "https://github.com/giuseppelupo1979/aggiornamenti-mac"
-  url "https://github.com/giuseppelupo1979/aggiornamenti-mac/archive/refs/tags/v1.11.0.tar.gz"
-  sha256 "e44f13df8e25e445e28dcf48f71bb46e307a545ecd1dc65df3c933754d63acae"
+  url "https://github.com/giuseppelupo1979/aggiornamenti-mac/archive/refs/tags/v1.12.0.tar.gz"
+  sha256 "b1448ffcbc3a10f5974737beaa734918d984108529f46325b80689cbaec9c78c"
   license "MIT"
 
   depends_on :macos
